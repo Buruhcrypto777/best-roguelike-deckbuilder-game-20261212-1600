@@ -1,8 +1,8 @@
 # Belldeep — a roguelike deckbuilder
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-roguelike%20deckbuilder-0d4258)](https://make.fun/c/best-roguelike-deckbuilder-game-20261212-1600)
-[![play in the browser](https://img.shields.io/badge/play-static%20HTML%20game-2ec4a6)](https://make.fun/c/best-roguelike-deckbuilder-game-20261212-1600)
-[![no build step](https://img.shields.io/badge/build-none%20needed-ffd166)](https://make.fun/c/best-roguelike-deckbuilder-game-20261212-1600)
+[![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/Buruhcrypto777/best-roguelike-deckbuilder-game-20261212-1600/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/Buruhcrypto777/best-roguelike-deckbuilder-game-20261212-1600/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
 
 The harbour bell drowned a hundred years ago. You are the Lantern Keeper, diving the
 flooded stair beneath the harbour with a deck of cards the tide gives back — past
